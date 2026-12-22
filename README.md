@@ -66,15 +66,15 @@ flowchart LR
     CLI["WebCrawlerMain (CLI Entry)"] --> Loader["ConfigurationLoader (Jackson JSON)"]
     Loader --> Guice["Guice Injector (WebCrawlerModule + ProfilerModule)"]
     Guice --> Proxy["Dynamic Proxy Wrapper (@Profiled Interceptor)"]
-    Proxy -->|"parallelism > 1"| FJP["ParallelWebCrawler (ForkJoinPool)"]
-    Proxy -->|"parallelism = 1"| Seq["SequentialWebCrawler (Legacy)"]
-    FJP -->|"Fork RecursiveAction Tasks"| Parser["PageParserImpl (Jsoup HTML Parser)"]
+    Proxy -->|parallelism > 1| FJP["ParallelWebCrawler (ForkJoinPool)"]
+    Proxy -->|parallelism = 1| Seq["SequentialWebCrawler (Legacy)"]
+    FJP -->|Fork RecursiveAction Tasks| Parser["PageParserImpl (Jsoup HTML Parser)"]
     Seq --> Parser
-    Parser -->|"Discovered Links"| FJP
-    Parser -->|"Atomic Merge"| Map["ConcurrentHashMap (Word Counts + Visited Set)"]
+    Parser -->|Discovered Links| FJP
+    Parser -->|Atomic Merge| Map["ConcurrentHashMap (Word Counts + Visited Set)"]
     Map --> Sort["WordCounts Stream Sorter (Top-K)"]
     Sort --> Writer["CrawlResultWriter (JSON File / Stdout)"]
-    Proxy -->|"Record Durations"| Prof["ProfilerImpl (RFC-1123 Trace Report)"]
+    Proxy -->|Record Durations| Prof["ProfilerImpl (RFC-1123 Trace Report)"]
 
     style CLI fill:#172554,stroke:#06b6d4,stroke-width:2px,color:#ffffff
     style Loader fill:#1e3a8a,stroke:#38bdf8,stroke-width:2px,color:#ffffff
