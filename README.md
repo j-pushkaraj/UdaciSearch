@@ -1,23 +1,23 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:172554,50:1d4ed8,100:06b6d4&height=210&section=header&text=UdaciSearch&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=High-Throughput%20Parallel%20Java%20Web%20Crawler%20and%20Dynamic%20Profiler&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="UdaciSearch Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:090a0f,55:111827,100:1e293b&height=175&section=header&text=UdaciSearch&fontSize=38&fontColor=f8fafc&fontAlignY=42&desc=High-Throughput%20Parallel%20Java%20Web%20Crawler%20and%20Dynamic%20Profiler&descColor=94a3b8&descAlignY=66&descSize=15&animation=fadeIn" width="100%" alt="UdaciSearch Banner" />
 
   <br/>
 
   <!-- Tech Stack Badges -->
-  <a href="https://openjdk.org/"><img src="https://img.shields.io/badge/Java-17_ForkJoinPool-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 17" /></a>
-  <a href="https://github.com/google/guice"><img src="https://img.shields.io/badge/Google_Guice-5.1.0_DI-1d4ed8?style=for-the-badge&logo=google&logoColor=white" alt="Google Guice" /></a>
-  <a href="https://github.com/FasterXML/jackson"><img src="https://img.shields.io/badge/Jackson-2.13.3_JSON-06b6d4?style=for-the-badge&logo=json&logoColor=white" alt="Jackson JSON" /></a>
-  <a href="https://jsoup.org/"><img src="https://img.shields.io/badge/Jsoup-1.14.3_HTML-0284c7?style=for-the-badge&logo=html5&logoColor=white" alt="Jsoup" /></a>
-  <a href="https://junit.org/junit5/"><img src="https://img.shields.io/badge/JUnit_5_%26_Truth-29_Tests-25A162?style=for-the-badge&logo=junit5&logoColor=white" alt="JUnit 5" /></a>
-  <a href="https://maven.apache.org/"><img src="https://img.shields.io/badge/Maven-Fat_JAR-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Maven" /></a>
+  <a href="https://openjdk.org/"><img src="https://img.shields.io/badge/Java-17_ForkJoinPool-1E293B?logo=openjdk&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Java 17" /></a>
+  <a href="https://github.com/google/guice"><img src="https://img.shields.io/badge/Google_Guice-5.1.0_DI-1E293B?logo=google&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Google Guice" /></a>
+  <a href="https://github.com/FasterXML/jackson"><img src="https://img.shields.io/badge/Jackson-2.13.3_JSON-1E293B?logo=json&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Jackson JSON" /></a>
+  <a href="https://jsoup.org/"><img src="https://img.shields.io/badge/Jsoup-1.14.3_HTML-1E293B?logo=html5&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Jsoup" /></a>
+  <a href="https://junit.org/junit5/"><img src="https://img.shields.io/badge/JUnit_5_%26_Truth-29_Tests-1E293B?logo=junit5&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="JUnit 5" /></a>
+  <a href="https://maven.apache.org/"><img src="https://img.shields.io/badge/Maven-Fat_JAR-1E293B?logo=apachemaven&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Maven" /></a>
 
   <br/>
 
   <!-- GitHub Dynamic Badges -->
-  <a href="https://github.com/j-pushkaraj/UdaciSearch/stargazers"><img src="https://img.shields.io/github/stars/j-pushkaraj/UdaciSearch?style=for-the-badge&color=1d4ed8&logo=github" alt="GitHub Stars" /></a>
-  <a href="https://github.com/j-pushkaraj/UdaciSearch/network/members"><img src="https://img.shields.io/github/forks/j-pushkaraj/UdaciSearch?style=for-the-badge&color=06b6d4&logo=github" alt="GitHub Forks" /></a>
-  <img src="https://img.shields.io/github/repo-size/j-pushkaraj/UdaciSearch?style=for-the-badge&color=172554&logo=files&logoColor=white" alt="Repo Size" />
-  <img src="https://img.shields.io/github/last-commit/j-pushkaraj/UdaciSearch?style=for-the-badge&color=0284c7&logo=git&logoColor=white" alt="Last Commit" />
+  <a href="https://github.com/j-pushkaraj/UdaciSearch/stargazers"><img src="https://img.shields.io/github/stars/j-pushkaraj/UdaciSearch?logo=github&style=flat-square&labelColor=090A0F&logoColor=E2E8F0&color=1E293B" alt="GitHub Stars" /></a>
+  <a href="https://github.com/j-pushkaraj/UdaciSearch/network/members"><img src="https://img.shields.io/github/forks/j-pushkaraj/UdaciSearch?logo=github&style=flat-square&labelColor=090A0F&logoColor=E2E8F0&color=1E293B" alt="GitHub Forks" /></a>
+  <img src="https://img.shields.io/github/repo-size/j-pushkaraj/UdaciSearch?logo=files&style=flat-square&labelColor=090A0F&logoColor=E2E8F0&color=1E293B" alt="Repo Size" />
+  <img src="https://img.shields.io/github/last-commit/j-pushkaraj/UdaciSearch?logo=git&style=flat-square&labelColor=090A0F&logoColor=E2E8F0&color=1E293B" alt="Last Commit" />
 
   <br/><br/>
 
@@ -33,19 +33,23 @@
   </p>
 </div>
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+</div>
 
 <a id="overview"></a>
-## 🌟 Executive Overview
+## Executive Overview
 
 **UdaciSearch** is a high-throughput, multi-threaded **Java 17** web crawler and word-frequency analytics engine engineered to replace a legacy single-threaded crawler with a scalable **`ForkJoinPool`** work-stealing architecture.
 
 Built around **Google Guice 5.1** dependency injection, **Java Dynamic Proxies** for non-invasive `@Profiled` method timing, **Jackson** builder-based JSON configuration/serialization, and **Jsoup** HTML parsing, UdaciSearch concurrently traverses link graphs under strict depth and deadline budgets while atomically aggregating top-N word counts with deterministic tie-breaking.
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+</div>
 
 <a id="features"></a>
-## ✨ Key Features Matrix
+## Key Features Matrix
 
 | Capability | Architectural Highlight | Engineering Benefit |
 | :--- | :--- | :--- |
@@ -56,10 +60,12 @@ Built around **Google Guice 5.1** dependency injection, **Java Dynamic Proxies**
 | 📊 **Functional Stream Analytics** | `WordCounts.sort()` with custom 3-tier comparator | Ranks top-K words by frequency (desc), word length (desc), and lexicographical order (asc) in a `LinkedHashMap` |
 | 📄 **Declarative JSON I/O** | Jackson `@JsonDeserialize(builder=...)` + `CrawlResultWriter` | Zero-boilerplate config ingestion, regex URL/word filtering, and pretty-printed JSON or stdout output |
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+</div>
 
 <a id="architecture"></a>
-## 🏗️ Concurrent Architecture & Execution Pipeline
+## Concurrent Architecture & Execution Pipeline
 
 ```mermaid
 flowchart LR
@@ -76,23 +82,25 @@ flowchart LR
     Sort --> Writer["CrawlResultWriter (JSON File / Stdout)"]
     Proxy -->|Record Durations| Prof["ProfilerImpl (RFC-1123 Trace Report)"]
 
-    style CLI fill:#172554,stroke:#06b6d4,stroke-width:2px,color:#ffffff
-    style Loader fill:#1e3a8a,stroke:#38bdf8,stroke-width:2px,color:#ffffff
-    style Guice fill:#1d4ed8,stroke:#60a5fa,stroke-width:2px,color:#ffffff
-    style Proxy fill:#0369a1,stroke:#38bdf8,stroke-width:2px,color:#ffffff
-    style FJP fill:#0284c7,stroke:#7dd3fc,stroke-width:2px,color:#ffffff
-    style Seq fill:#334155,stroke:#94a3b8,stroke-width:2px,color:#ffffff
-    style Parser fill:#0e7490,stroke:#22d3ee,stroke-width:2px,color:#ffffff
-    style Map fill:#155e75,stroke:#67e8f9,stroke-width:2px,color:#ffffff
-    style Sort fill:#1e40af,stroke:#93c5fd,stroke-width:2px,color:#ffffff
-    style Writer fill:#0f766e,stroke:#2dd4bf,stroke-width:2px,color:#ffffff
-    style Prof fill:#0f172a,stroke:#06b6d4,stroke-width:2px,color:#ffffff
+    style CLI fill:#0f172a,stroke:#64748b,stroke-width:1.5px,color:#f8fafc
+    style Loader fill:#111827,stroke:#818cf8,stroke-width:1.5px,color:#f8fafc
+    style Guice fill:#1e293b,stroke:#94a3b8,stroke-width:1.5px,color:#f8fafc
+    style Proxy fill:#0b1120,stroke:#38bdf8,stroke-width:1.5px,color:#f8fafc
+    style FJP fill:#171c2b,stroke:#a5b4fc,stroke-width:1.5px,color:#f8fafc
+    style Seq fill:#0f172a,stroke:#64748b,stroke-width:1.5px,color:#f8fafc
+    style Parser fill:#111827,stroke:#818cf8,stroke-width:1.5px,color:#f8fafc
+    style Map fill:#1e293b,stroke:#94a3b8,stroke-width:1.5px,color:#f8fafc
+    style Sort fill:#0b1120,stroke:#38bdf8,stroke-width:1.5px,color:#f8fafc
+    style Writer fill:#171c2b,stroke:#a5b4fc,stroke-width:1.5px,color:#f8fafc
+    style Prof fill:#0f172a,stroke:#64748b,stroke-width:1.5px,color:#f8fafc
 ```
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+</div>
 
 <a id="configuration"></a>
-## 📄 Configuration Schema & Sample Outputs
+## Configuration Schema & Sample Outputs
 
 ### JSON Configuration Parameters (`CrawlerConfiguration`)
 
@@ -162,10 +170,12 @@ com.udacity.webcrawler.parser.PageParserImpl#parse took 0m 7s 839ms
 </tr>
 </table>
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+</div>
 
 <a id="modules-tests"></a>
-## 🧪 Core Packages & Test Coverage Matrix (29 JUnit 5 Tests)
+## Core Packages & Test Coverage Matrix (29 JUnit 5 Tests)
 
 The Surefire runner executes `WebCrawlerTest` dynamically against **both** `SequentialWebCrawler` and `ParallelWebCrawler` using local HTML fixtures in `src/test/data/` (including cyclic infinite-loop graphs).
 
@@ -180,24 +190,28 @@ The Surefire runner executes `WebCrawlerTest` dynamically against **both** `Sequ
 | `SequentialWebCrawlerTest` | **1** | Single-threaded baseline crawler verification |
 | `CrawlResultWriterTest` | **1** | Pretty-printed JSON serialization without prematurely closing caller `Writer` |
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+</div>
 
 <a id="tech-stack"></a>
-## 🛠️ Technology Stack
+## Technology Stack
 
 | Layer | Technology | Purpose |
 | :--- | :--- | :--- |
-| **Runtime & Concurrency** | ![Java 17](https://img.shields.io/badge/Java-17_ForkJoinPool-ED8B00?style=flat-square&logo=openjdk&logoColor=white) | `ForkJoinPool`, `RecursiveAction`, `ConcurrentHashMap`, Stream API, Dynamic Proxies |
-| **Dependency Injection** | ![Google Guice](https://img.shields.io/badge/Google_Guice-5.1.0-1d4ed8?style=flat-square&logo=google&logoColor=white) | Modular wiring, `@Qualifier` annotations, and `Multibinder` strategy selection |
-| **JSON Serialization** | ![Jackson](https://img.shields.io/badge/Jackson-2.13.3-06b6d4?style=flat-square&logo=json&logoColor=white) | Builder-based configuration parsing & crawl result serialization |
-| **HTML Parsing** | ![Jsoup](https://img.shields.io/badge/Jsoup-1.14.3-0284c7?style=flat-square&logo=html5&logoColor=white) | Robust HTML fetching, DOM text extraction, and hyperlink resolution |
-| **Testing & Assertions** | ![JUnit 5](https://img.shields.io/badge/JUnit_5.8.2-Truth_1.1.3-25A162?style=flat-square&logo=junit5&logoColor=white) | Fluent assertions with Google Truth & parameterized crawler test suites |
-| **Build & Packaging** | ![Maven](https://img.shields.io/badge/Maven-Assembly_Fat_JAR-C71A36?style=flat-square&logo=apachemaven&logoColor=white) | Builds executable `target/udacity-webcrawler-1.0.jar` with all dependencies |
+| **Runtime & Concurrency** | ![Java 17](https://img.shields.io/badge/Java-17_ForkJoinPool-1E293B?logo=openjdk&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | `ForkJoinPool`, `RecursiveAction`, `ConcurrentHashMap`, Stream API, Dynamic Proxies |
+| **Dependency Injection** | ![Google Guice](https://img.shields.io/badge/Google_Guice-5.1.0-1E293B?logo=google&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Modular wiring, `@Qualifier` annotations, and `Multibinder` strategy selection |
+| **JSON Serialization** | ![Jackson](https://img.shields.io/badge/Jackson-2.13.3-1E293B?logo=json&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Builder-based configuration parsing & crawl result serialization |
+| **HTML Parsing** | ![Jsoup](https://img.shields.io/badge/Jsoup-1.14.3-1E293B?logo=html5&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Robust HTML fetching, DOM text extraction, and hyperlink resolution |
+| **Testing & Assertions** | ![JUnit 5](https://img.shields.io/badge/JUnit_5.8.2-Truth_1.1.3-1E293B?logo=junit5&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Fluent assertions with Google Truth & parameterized crawler test suites |
+| **Build & Packaging** | ![Maven](https://img.shields.io/badge/Maven-Assembly_Fat_JAR-1E293B?logo=apachemaven&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Builds executable `target/udacity-webcrawler-1.0.jar` with all dependencies |
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+</div>
 
 <a id="getting-started"></a>
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 - **Java JDK 17+**
@@ -236,10 +250,12 @@ java -classpath target/udacity-webcrawler-1.0.jar \
   src/main/java/com/udacity/webcrawler/main/config/sample_config_sequential.json
 ```
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+</div>
 
 <a id="structure"></a>
-## 📂 Project Structure
+## Project Structure
 
 ```text
 UdaciSearch/
@@ -269,17 +285,19 @@ UdaciSearch/
 └── README.md
 ```
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+</div>
 
-## 👤 Author & License
+## Author & License
 
 <div align="center">
 
 Crafted with ❤️ by **[Pushkaraj Joshi](https://github.com/j-pushkaraj)**
 
-[![GitHub Profile](https://img.shields.io/badge/GitHub-j--pushkaraj-1d4ed8?style=for-the-badge&logo=github&logoColor=white)](https://github.com/j-pushkaraj)
+[![GitHub Profile](https://img.shields.io/badge/GitHub-j--pushkaraj-1E293B?logo=github&style=flat-square&labelColor=090A0F&logoColor=E2E8F0)](https://github.com/j-pushkaraj)
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:172554,50:1d4ed8,100:06b6d4&height=110&section=footer" width="100%" alt="Footer Wave" />
+<img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/footer.svg" width="100%" alt="Footer Wave" />
 </div>
